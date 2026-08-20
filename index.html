@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/png" href="istock.jpg">
+    <title>Dagmawi G.</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <script src="https://jsdelivr.net"></script>
+</head>
+<body class="contanier">
+
+<style>
+  /* Default styles for mobile screens */
+@media (max-width: 600px){
+  .contanier{
+       width: auto;
+       height: auto;
+  }
+}
+ 
+
+@media (max-width: 1024px){
+  .contanier{
+       width: auto;
+       height: auto;
+  }
+}
+
+
+@media (max-width:  1440px){
+  .contanier{
+       width: auto;
+       height: auto;
+  }
+}
+
+
+
+
+
+</style>
+
+         <script src="https://kit.fontawesome.com/b246eacd62.js" crossorigin="anonymous"></script>
+        <nav class="p-5 bg-white md:flex md:item-center md:justify-between fixed top-0 left-0 w-full z-50 bg-white shadow-md rounded border-orange-500 mt-4">
+          <span class="text-2xl font[poppins] font-bold  cursor-pointer">
+            <img  class="h-10 inline" src="istock.jpg" alt="">
+           Dagmawi G.
+          </span>
+
+           <ul class="md:flex md:item-center">
+            <script src="https://kit.fontawesome.com/b246eacd62.js" crossorigin="anonymous"></script>
+           
+                   
+            <li class="mx-4"> 
+             <i class="fa-solid fa-user "></i><a href="#aboutme" class="bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text  font-extrabold text-transparent duration-500  font-handwritten"> about Me</a>
+            </li>
+
+             <li class="mx-4"> 
+             <i class="fa-solid fa-graduation-cap "></i><a href="#resume" class="bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text  font-extrabold text-transparent duration-500 font-handwritten"> Resume </a>
+            </li>
+
+             <li> 
+             <i class="fa-solid fa-briefcase"></i><a href="#portfolio" class="bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text  font-extrabold text-transparent duration-500 font-handwritten"> portfolio</a>
+            </li>
+
+             <li class="mx-4"> 
+             <i class="fa-solid fa-envelope"></i><a href="#contactme" class="bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text  font-extrabold text-transparent duration-500 font-handwritten" > contact Me</a>
+            </li>
+</nav>
+  
+
+
+
+        <div class="  p-4 s rounded   text-center text-2xl font-bold h-screen w-full bg-[url('lol.jpg')] bg-cover bg-center bg-no-repeat ">
+          <div class="mt-75 bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text text-5xl font-extrabold text-transparent text-center ">
+        <h1 style="font-size: 60px;" class="animated-text">Welcome to my portfolio</h1>   
+          <style>
+           .b{
+            font-size: 90px;
+            font-weight: 873;
+            justify-items: center;
+            font-style: italic;
+           
+           }
+
+          
+          </style>
+         </div>
+</div>
+ 
+
+
+    
+  
+  <div class="w-auto h-auto bg-[url('colorful.jpg')] bg-cover bg-center bg-no-repeat rounded">
+<div class="text-white bg-black-600 p-4 shadow-lg rounded text-left text-2xl font-bold   ">
+  <div class="bg-black p-4 rounded-lg shadow-md " id="aboutme">
+    <h1 class="text-3xl font-bold  text-left  font-handwritten bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text text-5xl font-extrabold text-transparent">About Me</h1>
+    <div>
+   <p class="text-white">My name is Dagmawi Gebreslassie, and I am an eighth-grade student at AIS. 
+    At 12 years old, I have already developed a deep passion for both intellectual challenges and creative pursuits; in my free time, I thoroughly enjoy playing chess and reading comedy books.
+     My journey into technology began when I started programming at the age of 9.
+      Over the past three years, I have dedicated myself to coding, a journey that has recently culminated in earning my official certification. 
+      Reaching this milestone fills me with immense gratitude, and I want to sincerely thank God as well as my dear family, whose unwavering support has guided me every step of the way.<br>
+      Dagmawi Gebreslassie
+   </p>
+
+   <img src="dagi.jpg" alt="" class="photo">
+ <style>
+  .photo {
+    border-radius: 50px;
+  }
+ </style>
+  </div>
+
+
+
+<section class="contanier">
+  <div class="slider-wrapper">
+    <div class="slider">
+      <img src="chees1.jpg" alt="Slideshow Image" id="slide12">
+       <img src="chess2.jpg" alt="Slideshow Image" id="slide23">
+        <img src="chess3.jpg" alt="Slideshow Image" id="slide34">
+    </div>
+    <div class="slider-nav">
+      <a href="#slide12"></a>
+      <a href="#slide23"></a>
+      <a href="#slide34"></a>
+    </div>
+  </div>
+</section>
+   
+<style>
+   .contanier {
+    padding: 2rem;
+    
+   }
+   .slider-wrapper {
+    position: relative;
+    max-width: 48rem;
+    margin: 0 auto;
+   
+   }
+   
+   .slider {
+    display: flex;
+    aspect-ratio: 16/9;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    box-shadow: 0 1.5rem 3rem -0.75rem hlsa(0, 0%, 0%, 0.25 );
+    border-radius: 0.5rem;
+   }
+
+   .slider img {
+     flex: 1 0 100%;
+     scroll-snap-align: start;
+   
+   }
+
+
+
+     
+
+
+
+   .slider-nav {
+    display: flex;
+    column-gap: 1rem;
+    position: absolute;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+   }
+
+   .slider-nav a {
+     width: 0.5rem;
+     height: 0.5rem;
+     border-radius: 50%;
+     background-color: rgb(8, 8, 146);
+     transform: opacity ease 250ms;
+   }
+
+   .slider-nav a:hover {
+    opacity: 1;
+   }
+
+</style>
+
+
+
+
+
+
+   <div class="text-color-white bg-black-600 p-4 shadow-lg rounded text-left text-2xl font-bold  ">
+  <div class="bg-black p-4 rounded-lg shadow-md " id="portfolio">
+    <h1 class="text-3xl font-bold  text-left  font-handwritten bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text text-5xl font-extrabold text-transparent">Portfolio</h1>
+
+  <!-- Row 1: Image Left, Text Right -->
+  <div class="flex flex-col md:flex-row items-center gap-8  display-flex bg">
+    <div class="w-full md:w-1/2  display-flex ">
+      <img src="WIN_20260818_18_05_36_Pro.jpg" alt="Description" class="w-full h-auto rounded-lg shadow-md" />
+    </div>
+    <div class="w-full md:w-1/2 display-flex">
+      <h2 class="text-2xl font-bold text-black-500 mb-2 bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text text-5xl font-extrabold text-transparent">Projects</h2>
+     <p class=""> During my seventh-grade year, my friends and I collaborated to build a custom website using Wix. 
+      Around that same time, we took on a calculator project where I took the lead on the front-end styling, ensuring the interface was both visually appealing and user-friendly.
+    </div>
+  </div>
+
+
+
+
+
+
+
+   <div class="text-color-white  p-4   text-left text-2xl font-bold    ">
+  <div class=" p-4  " id="resume">
+    <h1 class="text-3xl font-bold  text-left text-3xl font-bold  text-left  font-handwritten bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text text-5xl font-extrabold text-transparent font-handwritten" >My Resume</h1>
+    
+<p>
+ Name: Dagmawi G. <br>Contact: dagi89271@gmail.com <br> Location: Mekelle, Ethiopia
+
+Professional Objective <br>
+Enthusiastic and driven Grade 8 student with a passion for continuous learning and mastering new programming languages. <br>
+Seeking to expand my technical skill set while contributing to innovative web development projects. <br>
+<h3 class="bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text text-5xl font-extrabold text-transparent">Education</h3> <br>
+•	AIS (Axumite International School) — Grade 8 Student <br>
+•	Core Academic Interests: Mathematics and Physics <br>
+<h3 class="bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text text-5xl font-extrabold text-transparent">Technical Skills</h3> <br>
+•	Web Development: Full-Stack design, styling,<br>
+ and website creation. <br>
+•	Platforms & Tools: HTML, CSS, JAVASCRIPT, Github.com. <br>
+•	Experience: 3+ years of programming experience (began at age 9); certified developer. <br>
+<h3 class="bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text text-5xl font-extrabold text-transparent">Key Projects</h3> <br>
+•	Collaborative Wix Website (Grade 7): Teamed up with peers to design, build, and deploy <br>a functional website. <br>
+•	Calculator Application (Grade 7): Served as the lead designer, responsible for the visual interface <br> and user-experience styling. <br>
+ <h3 class="bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text text-5xl font-extrabold text-transparent">Extracurricular Activities</h3> <br>
+•	Competitive Chess: Dedicated classical chess player focused on strategic thinking  <br>and tactical analysis. <br>
+•	Avid Reader: Enthusiast of comedy literature. <br>
+
+</p>
+</div>
+
+
+   <div class="text-color-white  p-4  rounded text-left text-2xl font-bold  "id="contactme ">
+  <div  class=" p-4">
+    <h1 class="text-3xl font-bold  text-left  font-handwritten bg-linear-to-r from-blue-500 to-purple-500 bg-clip-text text-5xl font-extrabold text-transparent ">Contact Information</h1>
+    <div>
+   <h1 class=" text-blue-300 font-bold text-2xl font-handwritten">Email</h1>
+   <p> dagi89271@gmail.com</p>
+  </div>
+
+
+<H1 class="text">SINCERLY.</H1>
+
+
+<style>
+  .text{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font: italic;
+    font-weight: bold;
+    font-size: small;
+  }
+</style>
+</div>
+</div>
+
+</body>
+</html>
